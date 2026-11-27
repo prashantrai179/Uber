@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Earn money by Driving or Get a cab</title>
+    <link
+      rel="shortcut icon"
+      href="./assests/tittleLogo.png"
+      type="image/x-icon"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <!-- Navbar -->
+      <div class="nav-bar">
+        <div class="logo">
+          <img src="assests/logo.png" alt="logo" />
+        </div>
+
+        <nav class="nav-left">
+          <ul>
+            <li>Ride</li>
+            <li>Drive</li>
+            <li>Travel</li>
+            <li>Business</li>
+            <li>About<i class="fa-solid fa-chevron-down"></i></li>
+          </ul>
+        </nav>
+        <nav class="nav-right">
+          <ul>
+            <li><i class="fa-solid fa-earth-oceania"></i>EN</li>
+            <li>Help</li>
+            <li>Log in</li>
+            <li><button id="signup-btn" type="button">Sign up</button></li>
+          </ul>
+        </nav>
+      </div>
+      <!-- Hero-section -->
+      <section class="hero-section">
+        <div id="content-container">
+          <p>
+            <i class="fa-solid fa-location-dot"></i>
+            Indore, IN <span id="change-city">Change city</span>
+          </p>
+          <p id="goanywhere-heading">Go anywhere</p>
+          <span id="pickup">
+            <i class="fa-solid fa-clock"></i>Pickup now
+            <i class="fa-solid fa-chevron-down"></i>
+          </span>
+
+          <div class="input-field">
+            <i class="fa-solid fa-circle-dot"></i>
+            <input
+              type="text"
+              name="Pickup location"
+              placeholder="Pickup location"
+            />
+            <i class="fa-solid fa-location-arrow"></i>
+          </div>
+          <div class="input-field">
+            <i class="fa-brands fa-uber"></i>
+            <input
+              type="text"
+              name="Dropoff location"
+              placeholder="Dropoff location"
+            />
+          </div>
+          <div id="btn-link-container">
+            <button type="button">See prices</button>
+            <a href="#">Log in to check your activity</a>
+          </div>
+        </div>
+        <div id="images-container">
+          <img src="./assests/heroContainer.png" alt="image" />
+        </div>
+      </section>
+    </header>
+    <main>
+      <section class="explore-section">
+        <h1>Explore what you can do with Uber</h1>
+        <div class="explore-row">
+          <div class="explore-card">
+            <div class="exp-card-content">
+              <h4>Ride</h4>
+              <p>Go anywhere with uber. Request a ride, hopin, and go.</p>
+              <button type="button">Details</button>
+            </div>
+            <div class="exp-card-img">
+              <img src="./assests/explore/car.png" alt="" />
+            </div>
+          </div>
+          <div class="explore-card">
+            <div class="exp-card-content">
+              <h4>Reserve</h4>
+              <p>
+                Reserve your ride in advance so you can relax on the day of your
+                trip.
+              </p>
+              <button type="button">Details</button>
+            </div>
+            <div class="exp-card-img">
+              <img src="./assests/explore/calender.png" alt="" />
+            </div>
+          </div>
+          <div class="explore-card">
+            <div class="exp-card-content">
+              <h4>Bike Saver</h4>
+              <p>Get affordable motorbike rides in minutes at your doorstep.</p>
+              <button type="button">Details</button>
+            </div>
+            <div class="exp-card-img">
+              <img src="./assests/explore/bike.png" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="explore-row">
+          <div class="explore-card">
+            <div class="exp-card-content">
+              <h4>Intercity</h4>
+              <p>
+                Get convenient, affordable outstation cabs anytime at your door.
+              </p>
+              <button type="button">Details</button>
+            </div>
+            <div class="exp-card-img">
+              <img src="./assests/explore/intercity.png" alt="" />
+            </div>
+          </div>
+          <div class="explore-card">
+            <div class="exp-card-content">
+              <h4>Parcel</h4>
+              <p>Uber makes same-day item delivery easier than ever.</p>
+              <button type="button">Details</button>
+            </div>
+            <div class="exp-card-img">
+              <img src="./assests/explore/parcel.png" alt="" />
+            </div>
+          </div>
+          <div class="explore-card">
+            <div class="exp-card-content">
+              <h4>Airport</h4>
+              <p>
+                Request a ride to or from the airport with room for your
+                luggage.
+              </p>
+              <button type="button">Details</button>
+            </div>
+            <div class="exp-card-img">
+              <img src="./assests/explore/luggage.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="request-ride-section">
+        <h1>How to request a ride</h1>
+        <div id="request-sec-row-container">
+          <div class="request-card">
+            <div id="request-card-image">
+              <img src="./assests/request/map.png" alt="" />
+            </div>
+            <div id="request-card-content">
+              <h4>Get Started</h4>
+              <p>
+                Enter your destination on Uber.com or in the Uber app. Choose a
+                ride and confirm.
+              </p>
+            </div>
+          </div>
+          <div class="request-card">
+            <div id="request-card-image">
+              <img src="./assests/request/innercar.png" alt="" />
+            </div>
+            <div id="request-card-content">
+              <h4>Get Started</h4>
+              <p>
+                Enter your destination on Uber.com or in the Uber app. Choose a
+                ride and confirm.
+              </p>
+            </div>
+          </div>
+          <div class="request-card">
+            <div id="request-card-image">
+              <img src="./assests/request/outercar.png" alt="" />
+            </div>
+            <div id="request-card-content">
+              <h4>Get Started</h4>
+              <p>
+                Enter your destination on Uber.com or in the Uber app. Choose a
+                ride and confirm.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div id="request-section-pagination">
+          <span>1/2</span><span><i class="fa-solid fa-chevron-left"></i></span
+          ><span><i class="fa-solid fa-chevron-right"></i></span>
+        </div>
+      </section>
+
+      <section id="planning-section">
+        <div id="planning-content">
+          <h1>Planning your next getaway?</h1>
+          <p>
+            From weekend road trip to international destination, we've got you
+            covered. Explore transport options, points of interest, and more
+            with our new City Hub.
+          </p>
+          <span id="planning-location-btn"
+            ><i class="fa-solid fa-location-dot"></i>
+            Bhopal
+            <i class="fa-solid fa-chevron-down"></i>
+          </span>
+        </div>
+        <div id="planning-img">
+          <img src="./assests/planning.png" alt="" />
+        </div>
+      </section>
+
+      <section id="request-ride-section">
+        <h1>More ways to use Uber</h1>
+        <div id="request-sec-row-container">
+          <div class="request-card">
+            <div id="request-card-image">
+              <img src="./assests/ways to use/plantrip.png" alt="" />
+            </div>
+            <div id="request-card-content">
+              <h4>Plan your trip in advance</h4>
+              <p>
+                Book your ride up to 90 days ahead by choosing Reserve on
+                Uber.com or in the app.
+              </p>
+              <a href="#">Reserve now</a>
+            </div>
+          </div>
+          <div class="request-card">
+            <div id="request-card-image">
+              <img src="./assests/ways to use/rideinstyle.png" alt="" />
+            </div>
+            <div id="request-card-content">
+              <h4>Ride in style</h4>
+              <p>Travel in high-end vehicles with our top-rated drivers.</p>
+              <a href="#">See prices</a>
+            </div>
+          </div>
+          <div class="request-card">
+            <div id="request-card-image">
+              <img src="./assests/ways to use/senditem.png" alt="" />
+            </div>
+            <div id="request-card-content">
+              <h4>Send items within the day</h4>
+              <p>
+                Get same-day local delivery of forgotten keys, care packages,
+                and much more.
+              </p>
+              <a href="#">Send a package</a>
+            </div>
+          </div>
+        </div>
+        <div id="request-section-pagination">
+          <!-- <span>1/2</span><span><i class="fa-solid fa-chevron-left"></i></span><span><i class="fa-solid fa-chevron-right"></i></span> -->
+        </div>
+      </section>
+
+      <img id="auto-img" src="./assests/auto.png" alt="auto" />
+
+      <section id="earn-benefits-section">
+        <div id="earn-section">
+          <h1>Earn with Uber</h1>
+          <div class="earn-container">
+            <div class="earn-card">
+              <div id="earn-card-image">
+                <img src="./assests/earnBenefits/drive.png" alt="" />
+              </div>
+              <div class="earn-card-content">
+                <h4>Drive and earn on your schedule</h4>
+                <p>Make money with rides. Use your car or rent one</p>
+                <a href="#">Sign up to drive</a>
+              </div>
+            </div>
+            <div class="earn-card">
+              <div id="earn-card-image">
+                <img src="./assests/earnBenefits/earn.png" alt="" />
+              </div>
+              <div class="earn-card-content">
+                <h4>Earn with your specialized skills.</h4>
+                <p>
+                  Turn your expertise into a remote earning opportunity with
+                  Uber AI Solutions.
+                </p>
+                <a href="#">Sign up</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="benefits-section">
+          <div id="benefits-images">
+            <img src="./assests/earnBenefits/benefits.png" alt="image" />
+          </div>
+          <div id="benefits-content">
+            <h1>All the benefits of Uber, reimagined for business</h1>
+            <p>
+              Uber for Business gives your organization more control, deeper
+              insights, and features built for enterprise users. Manage and
+              track business travel, meal programs, and more on one dashboard.
+            </p>
+            <button type="button">Learn more</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="apps-section">
+        <h1>It's easier in the apps</h1>
+        <div id="scanner-container">
+          <div class="scanner-container-content">
+            <div><img src="./assests/1qr.png" alt="QR" /></div>
+            <div class="scanner-info">
+              <h2>Download the uber app</h2>
+              <p>Scan the document</p>
+            </div>
+            <div><i class="fa-solid fa-arrow-right"></i></div>
+          </div>
+          <div class="scanner-container-content">
+            <div><img src="./assests/2qr.png" alt="QR" /></div>
+            <div class="scanner-info">
+              <h2>Download the uber app</h2>
+              <p>Scan the document</p>
+            </div>
+            <div><i class="fa-solid fa-arrow-right"></i></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="last-section">
+        <div id="last-section-img">
+          <img src="./assests/lastimg.png" alt="image" />
+        </div>
+        <div id="last-section-content">
+          <h1>All the benefits of Uber, reimagined for business</h1>
+          <p>
+            Uber for Business gives your organization more control, deeper
+            insights, and features built for enterprise users. Manage and track
+            business travel, meal programs, and more on one dashboard.
+          </p>
+          <button type="button">Learn more</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div id="uber-name">Uber</div>
+      <div id="help-center">Visit Help Center</div>
+      <div id="footer-list-container">
+        <div id="footer-list">
+          <div class="all-list-item">
+            <p class="footer-items">Company</p>
+            <ul class="list-content">
+              <li>About</li>
+              <li>Our offerings</li>
+              <li>Newsroom</li>
+              <li>Investors</li>
+              <li>Blog</li>
+              <li>Careers</li>
+              <li>Uber One</li>
+            </ul>
+          </div>
+          <div class="all-list-item">
+            <p class="footer-items">Products</p>
+            <ul class="list-content">
+              <li>Ride</li>
+              <li>Drive</li>
+              <li>Eat</li>
+              <li>Uber for Business</li>
+              <li>Uber Freight</li>
+              <li>Uber Health</li>
+              <li>Uber Advertising</li>
+            </ul>
+          </div>
+          <div class="all-list-item">
+            <p class="footer-items">Global citizenship</p>
+            <ul class="list-content">
+              <li>Satefy</li>
+              <li>Sustainability</li>
+            </ul>
+          </div>
+          <div class="all-list-item">
+            <p class="footer-items">Travel</p>
+            <ul class="list-content">
+              <li>Reserve</li>
+              <li>Airports</li>
+              <li>Hotels</li>
+              <li>Cities</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="social-media-footer">
+        <div id="socal-media-left">
+          <button type="button"><i class="fa-brands fa-linkedin"></i></button>
+          <button type="button"><i class="fa-brands fa-youtube"></i></button>
+          <button type="button"><i class="fa-brands fa-instagram"></i></button>
+          <button type="button"><i class="fa-brands fa-x-twitter"></i></button>
+        </div>
+        <!-- <div id="social-media-right">
+            
+          </div> -->
+        <span id="socal-media-right">
+          <button type="button">
+            <i class="fa-solid fa-globe"></i> Engish
+          </button>
+          <button type="button">
+            <i class="fa-solid fa-location-dot"></i> Indore
+          </button>
+        </span>
+      </div>
+
+      <div id="playstore">
+        <img src="./assests/playstore/android.svg" alt="image" />
+        <img src="./assests/playstore/apple.svg" alt="" />
+      </div>
+
+      <div id="lastline">
+        <div>© 2026 Uber Technologies Inc.</div>
+        <div id="privacy">
+          <p>Privacy</p>
+          <p>Accessibility</p>
+          <p>Terms</p>
+        </div>
+      </div>
+      <div id="seeprices"><button type="button">See Prices</button></div>
+    </footer>
+  </body>
+</html>
